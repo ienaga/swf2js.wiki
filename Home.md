@@ -1,1 +1,1 @@
-Welcome to the swf2js wiki!
+[ReleaseNotes](https://github.com/ienaga/swf2js/wiki/Release-Notes)
