@@ -1,5 +1,8 @@
 Release Notes  
 ======
+--[ swf2js 0.2.29 ] Release Date: 03 Jun 2015  
+* [NEW] XMLHttpRequest2  
+
 --[ swf2js 0.2.28 ] Release Date: 02 Jun 2015  
 * [BUGFIX] CacheStore  
 * [BUGFIX] render 'Button'  
