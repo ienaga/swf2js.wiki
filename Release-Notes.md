@@ -1,5 +1,14 @@
 Release Notes  
 ======
+--[ swf2js 0.3.0 ] Release Date: 11 Jun 2015  
+* [NEW] Multiple swf Playback  
+* [BUGFIX] PlaceObject  
+* [BUGFIX] loadMovie  
+* [BUGFIX] unloadMovie  
+* [BUGFIX] loadMovieNum  
+* [BUGFIX] unloadMovieNum  
+* [BUGFIX] loadVariablesNum  
+
 --[ swf2js 0.2.29 ] Release Date: 03 Jun 2015  
 * [NEW] XMLHttpRequest2  
 
