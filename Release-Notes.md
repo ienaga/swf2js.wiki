@@ -1,12 +1,17 @@
 Release Notes  
 ======
+--[ swf2js 0.3.2 ] Release Date: 22 Jun 2015  
+* [BUGFIX] ZLIB  
+* [BUGFIX] swf2js.reload  
+
+
 --[ swf2js 0.3.1 ] Release Date: 12 Jun 2015  
-[NEW] Controller API [loadMovie]  
-[NEW] Controller API [unloadMovie]  
-[NEW] Controller API [getURL]  
-[NEW] Controller API [loadVariables]  
-[NEW] Controller API [duplicateMovieClip]  
-[NEW] Controller API [removeMovieClip]  
+* [NEW] Controller API [loadMovie]  
+* [NEW] Controller API [unloadMovie]  
+* [NEW] Controller API [getURL]  
+* [NEW] Controller API [loadVariables]  
+* [NEW] Controller API [duplicateMovieClip]  
+* [NEW] Controller API [removeMovieClip]  
 
 
 --[ swf2js 0.3.0 ] Release Date: 11 Jun 2015  
