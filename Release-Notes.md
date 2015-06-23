@@ -1,9 +1,9 @@
 Release Notes  
 ======
 --[ swf2js 0.3.3 ] Release Date: 23 Jun 2015  
-[NEW] DefineFontInfo  
-[NEW] DefineFontInfo2  
-[BUGFIX] DefineFontAlignZones  
+* [NEW] DefineFontInfo  
+* [NEW] DefineFontInfo2  
+* [BUGFIX] DefineFontAlignZones  
 
 
 --[ swf2js 0.3.2 ] Release Date: 22 Jun 2015  
