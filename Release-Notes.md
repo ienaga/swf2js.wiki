@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.3.4 ] Release Date: 24 Jun 2015
+* [BUGFIX] ActionScript  
+* [BUGFIX] resize  
+
+  
 --[ swf2js 0.3.3 ] Release Date: 23 Jun 2015  
 * [NEW] DefineFontInfo  
 * [NEW] DefineFontInfo2  
