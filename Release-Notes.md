@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.3.5 ] Release Date: 14 Jul 2015
+* [BUGFIX] Android touch event    
+
+
 --[ swf2js 0.3.4 ] Release Date: 24 Jun 2015
 * [BUGFIX] ActionScript  
 * [BUGFIX] resize  
