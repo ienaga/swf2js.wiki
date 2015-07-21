@@ -1,5 +1,8 @@
 Release Notes  
 ======
+--[ swf2js 0.3.6 ] Release Date: 21 Jul 2015
+* [BUGFIX] PC touch event   
+
 --[ swf2js 0.3.5 ] Release Date: 14 Jul 2015
 * [BUGFIX] Android touch event    
 
@@ -372,4 +375,3 @@ Release Notes
 
 --[ swf2js 0.0.1 ] Release Date: 01 Jan 2014  
 Planned Release.
-
