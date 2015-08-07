@@ -1,5 +1,11 @@
 Release Notes  
 ======
+--[ swf2js 0.3.7 ] Release Date: 07 Aug 2015
+* [UPDATE] refactoring rendering speed   
+* [BUGFIX] ActionScript   
+* [BUGFIX] CacheStore   
+* [BUGFIX] onClipEvent   
+
 --[ swf2js 0.3.6 ] Release Date: 21 Jul 2015
 * [BUGFIX] PC touch event   
 
