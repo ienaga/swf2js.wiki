@@ -2,6 +2,11 @@ Release Notes
 ======
 --[ swf2js 0.3.8 ] Release Date: 11 Aug 2015  
 * [BUGFIX] ActionScript  
+* [BUGFIX] hitTest  
+
+
+--[ swf2js 0.3.8 ] Release Date: 11 Aug 2015  
+* [BUGFIX] ActionScript  
 * [BUGFIX] Tag ‘DefineEditText’  
 * [BUGFIX] onClipEvent  
 * [BUGFIX] StartSound  
