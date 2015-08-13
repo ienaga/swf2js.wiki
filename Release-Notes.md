@@ -1,6 +1,11 @@
 Release Notes  
 ======
---[ swf2js 0.3.8 ] Release Date: 11 Aug 2015  
+--[ swf2js 0.3.10 ] Release Date: 13 Aug 2015  
+* [BUGFIX] hitTest  
+* [BUGFIX] onClipEvent  
+
+
+--[ swf2js 0.3.9 ] Release Date: 12 Aug 2015  
 * [BUGFIX] ActionScript  
 * [BUGFIX] hitTest  
 
