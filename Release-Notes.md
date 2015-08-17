@@ -1,5 +1,11 @@
 Release Notes  
 ======
+--[ swf2js 0.3.10 ] Release Date: 17 Aug 2015  
+* [BUGFIX] ActionScript 'StartDrag'  
+* [BUGFIX] ActionScript 'StopDrag'  
+* [BUGFIX] ActionScript 'If'  
+
+
 --[ swf2js 0.3.10 ] Release Date: 13 Aug 2015  
 * [BUGFIX] hitTest  
 * [BUGFIX] onClipEvent  
