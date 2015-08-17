@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.3.10 ] Release Date: 17 Aug 2015  
+--[ swf2js 0.3.11 ] Release Date: 17 Aug 2015  
 * [BUGFIX] ActionScript 'StartDrag'  
 * [BUGFIX] ActionScript 'StopDrag'  
 * [BUGFIX] ActionScript 'If'  
