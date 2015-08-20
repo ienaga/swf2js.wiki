@@ -1,14 +1,14 @@
 Release Notes  
 ======
 --[ swf2js 0.4.0 ] Release Date: 20 Aug 2015  
+* [new] API 'createRootMovieClip'  
+* [new] Sound  
 * [BUGFIX] ActionScript 'swapDepths'  
 * [BUGFIX] ActionScript 'attachMovie'  
 * [BUGFIX] ActionScript 'getBytesLoaded'  
 * [BUGFIX] ActionScript 'getBytesTotal'  
 * [BUGFIX] ActionScript 'attachMovie'  
 * [BUGFIX] ActionScript 'onClipEvent'  
-* [new] Sound  
-* [new] API  
 
 
 --[ swf2js 0.3.11 ] Release Date: 17 Aug 2015  
