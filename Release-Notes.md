@@ -1,5 +1,16 @@
 Release Notes  
 ======
+--[ swf2js 0.5.0 ] Release Date: 15 Sep 2015  
+* [new] Supports: SWF7    
+* [new] TextField  
+* [BUGFIX] ActionScript 'swapDepths'  
+* [BUGFIX] ActionScript 'attachMovie'  
+* [BUGFIX] hitTest  
+* [BUGFIX] onClipEvent  
+* [BUGFIX] Tag 'DefineMorphShape'  
+* [BUGFIX] Tag 'DefineMorphShape2'  
+
+
 --[ swf2js 0.4.0 ] Release Date: 20 Aug 2015  
 * [new] API 'createRootMovieClip'  
 * [new] Sound  
