@@ -3,6 +3,7 @@ Release Notes
 --[ swf2js 0.5.0 ] Release Date: 15 Sep 2015  
 * [new] Supports: SWF7    
 * [new] TextField  
+* [new] setMask    
 * [BUGFIX] ActionScript 'swapDepths'  
 * [BUGFIX] ActionScript 'attachMovie'  
 * [BUGFIX] hitTest  
