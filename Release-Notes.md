@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.1 ] Release Date: 16 Sep 2015  
+* [BUGFIX] ActionScript 'swapDepths'  
+
+
 --[ swf2js 0.5.0 ] Release Date: 15 Sep 2015  
 * [new] Supports: SWF7    
 * [new] TextField  
