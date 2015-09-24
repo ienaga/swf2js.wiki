@@ -1,6 +1,7 @@
 Release Notes  
 ======
 --[ swf2js 0.5.2 ] Release Date: 24 Sep 2015  
+* [new] Key  
 * [BUGFIX] ActionScript 'ActionModulo'  
 * [BUGFIX] Property '_rotation'  
 
