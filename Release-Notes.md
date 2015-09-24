@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.2 ] Release Date: 24 Sep 2015  
+* [BUGFIX] ActionScript 'ActionModulo'  
+* [BUGFIX] Property '_rotation'  
+
+
 --[ swf2js 0.5.1 ] Release Date: 16 Sep 2015  
 * [BUGFIX] ActionScript 'swapDepths'  
 
