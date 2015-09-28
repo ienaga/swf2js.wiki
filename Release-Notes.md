@@ -4,7 +4,9 @@ Release Notes
 * [NEW] ActionScript 'ASSetPropFlags'  
 * [BUGFIX] VectorToCanvas  
 * [BUGFIX] ActionScript 'ActionCallFunction', 'ActionCallFunction2'  
-  
+* [BUGFIX] Tag 'DefineMorphShape'  
+* [BUGFIX] Tag 'DefineMorphShape2'  
+
 
 --[ swf2js 0.5.2 ] Release Date: 24 Sep 2015  
 * [new] Key  
