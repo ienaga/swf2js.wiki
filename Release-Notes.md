@@ -5,6 +5,8 @@ Release Notes
 * [BUGFIX] VectorToCanvas  
 * [BUGFIX] ActionScript 'ActionCallFunction', 'ActionCallFunction2'  
 * [BUGFIX] ActionScript 'gotoAndPlay'  
+* [BUGFIX] ActionScript 'getURL2'  
+* [BUGFIX] Sound 'start'  
 * [BUGFIX] Tag 'DefineMorphShape'  
 * [BUGFIX] Tag 'DefineMorphShape2'  
 
