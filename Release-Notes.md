@@ -1,9 +1,10 @@
 Release Notes  
 ======
---[ swf2js 0.5.3 ] Release Date: 01 Oct 2015  
+--[ swf2js 0.5.3 ] Release Date: 29 Sep 2015  
 * [NEW] ActionScript 'ASSetPropFlags'  
 * [BUGFIX] VectorToCanvas  
 * [BUGFIX] ActionScript 'ActionCallFunction', 'ActionCallFunction2'  
+* [BUGFIX] ActionScript 'gotoAndPlay'  
 * [BUGFIX] Tag 'DefineMorphShape'  
 * [BUGFIX] Tag 'DefineMorphShape2'  
 
