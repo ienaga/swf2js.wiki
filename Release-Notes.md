@@ -1,5 +1,12 @@
 Release Notes  
 ======
+--[ swf2js 0.5.4 ] Release Date: 30 Sep 2015  
+* [BUGFIX] ActionScript 'GoToFrame2'  
+* [BUGFIX] ActionScript 'CallMethod'  
+* [BUGFIX] ActionScript 'ActionCallFunction'  
+* [BUGFIX] ActionScript 'ActionStoreRegister'  
+
+
 --[ swf2js 0.5.3 ] Release Date: 29 Sep 2015  
 * [NEW] ActionScript 'ASSetPropFlags'  
 * [BUGFIX] VectorToCanvas  
