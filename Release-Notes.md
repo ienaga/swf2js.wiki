@@ -1,5 +1,13 @@
 Release Notes  
 ======
+--[ swf2js 0.5.5 ] Release Date: 05 Oct 2015  
+[BUGFIX] ActionScript 'ActionEquals2'  
+[BUGFIX] ActionScript 'ActionWith'  
+[BUGFIX] ActionScript 'ActionStackSwap'  
+[BUGFIX] ActionScript 'removeMovieClip'  
+[BUGFIX] ActionScript 'getMovieClip'  
+
+
 --[ swf2js 0.5.4 ] Release Date: 30 Sep 2015  
 * [BUGFIX] ActionScript 'GoToFrame2'  
 * [BUGFIX] ActionScript 'CallMethod'  
