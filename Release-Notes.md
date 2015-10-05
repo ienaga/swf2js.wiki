@@ -6,6 +6,8 @@ Release Notes
 * [BUGFIX] ActionScript 'ActionStackSwap'  
 * [BUGFIX] ActionScript 'removeMovieClip'  
 * [BUGFIX] ActionScript 'getMovieClip'  
+* [BUGFIX] ActionScript 'onPress'  
+* [BUGFIX] ActionScript 'onRelease'  
 
 
 --[ swf2js 0.5.4 ] Release Date: 30 Sep 2015  
