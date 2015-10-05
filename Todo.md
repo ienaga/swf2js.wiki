@@ -8,8 +8,6 @@
 * DefineButtonCxform  
 * ImportAssets  
 * EnableDebugger  
-* DefineVideoStream  
-* VideoFrame  
 * ScriptLimits  
 * SetTabIndex  
 * ImportAssets2  
