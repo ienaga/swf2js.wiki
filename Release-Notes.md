@@ -1,5 +1,13 @@
 Release Notes  
 ======
+--[ swf2js 0.5.6 ] Release Date: 06 Oct 2015  
+* [BUGFIX] ActionScript 'ActionDefineFunction'  
+* [BUGFIX] ActionScript 'ActionDefineFunction2'  
+* [BUGFIX] Button 'EventAction'  
+* [BUGFIX] render 'reset'  
+* [BUGFIX] TextField 'ZoneTable'  
+
+
 --[ swf2js 0.5.5 ] Release Date: 05 Oct 2015  
 * [BUGFIX] ActionScript 'ActionEquals2'  
 * [BUGFIX] ActionScript 'ActionWith'  
