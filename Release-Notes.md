@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.7 ] Release Date: 07 Oct 2015  
+* [NEW] XML
+* [BUGFIX] ActionCallFunction
+
+
 --[ swf2js 0.5.6 ] Release Date: 06 Oct 2015  
 * [BUGFIX] ActionScript 'ActionDefineFunction'  
 * [BUGFIX] ActionScript 'ActionDefineFunction2'  
