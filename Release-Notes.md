@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.10 ] Release Date: 13 Oct 2015  
+* [UPDATE] refactoring code
+
+
 --[ swf2js 0.5.9 ] Release Date: 13 Oct 2015  
 * [UPDATE] refactoring code
 
