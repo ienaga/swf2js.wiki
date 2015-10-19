@@ -1,6 +1,11 @@
 Release Notes  
 ======
---[ swf2js 0.5.10 ] Release Date: 16 Oct 2015  
+--[ swf2js 0.5.12 ] Release Date: 19 Oct 2015  
+* [UPDATE] refactoring code
+* [BUGFIX] DefineEditText
+
+
+--[ swf2js 0.5.11 ] Release Date: 16 Oct 2015  
 * [UPDATE] refactoring code
 * [BUGFIX] DefineEditText
 
