@@ -11,7 +11,6 @@
 * ScriptLimits  
 * SetTabIndex  
 * ImportAssets2  
-* DefineScalingGrid  
 * DefineBinaryData  
 * DefineFont4  
 
