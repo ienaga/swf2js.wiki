@@ -1,8 +1,3 @@
-##### *ActionScript*  
-
-* SWF 9  
-
-
 ##### *TAG*  
 
 * DefineButtonCxform  
