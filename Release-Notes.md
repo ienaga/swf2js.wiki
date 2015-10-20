@@ -1,5 +1,14 @@
 Release Notes  
 ======
+--[ swf2js 0.5.13 ] Release Date: 20 Oct 2015  
+* [BUGFIX] initActions
+* [BUGFIX] attachMovie
+* [BUGFIX] ActionNewMethod
+* [BUGFIX] ActionSetMember
+* [BUGFIX] ActionExtends
+* [BUGFIX] ActionGetProperty
+
+
 --[ swf2js 0.5.12 ] Release Date: 19 Oct 2015  
 * [UPDATE] refactoring code
 * [BUGFIX] DefineEditText
