@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.14 ] Release Date: 21 Oct 2015
+* [BUGFIX] DefineEditText
+* [BUGFIX] startDrag
+  
+
 --[ swf2js 0.5.13 ] Release Date: 20 Oct 2015  
 * [BUGFIX] initActions
 * [BUGFIX] attachMovie
