@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.15 ] Release Date: 22 Oct 2015
+* [BUGFIX] LinearGradient
+
+
 --[ swf2js 0.5.14 ] Release Date: 21 Oct 2015
 * [BUGFIX] DefineEditText
 * [BUGFIX] startDrag
