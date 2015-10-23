@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.16 ] Release Date: 23 Oct 2015
+* [NEW] BlendMode
+
+
 --[ swf2js 0.5.15 ] Release Date: 22 Oct 2015
 * [BUGFIX] LinearGradient
 
