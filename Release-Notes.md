@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.17 ] Release Date: 28 Oct 2015
+* [UPDATE] refactoring BlendMode
+* [BUGFIX] PlaceObject
+
+
 --[ swf2js 0.5.16 ] Release Date: 23 Oct 2015
 * [NEW] BlendMode
 
