@@ -1,5 +1,12 @@
 Release Notes  
 ======
+--[ swf2js 0.5.18 ] Release Date: 29 Oct 2015
+* [NEW] LoadVars
+* [UPDATE] button event onPress, onRelease
+* [UPDATE] EditText [TextArea change text]
+* [BUGFIX] PlaceObject
+
+
 --[ swf2js 0.5.17 ] Release Date: 28 Oct 2015
 * [UPDATE] refactoring BlendMode
 * [BUGFIX] PlaceObject
