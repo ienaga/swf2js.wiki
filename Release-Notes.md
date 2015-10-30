@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.19 ] Release Date: 30 Oct 2015
+* [BUGFIX] attachMovie
+
+
+
 --[ swf2js 0.5.18 ] Release Date: 29 Oct 2015
 * [NEW] LoadVars
 * [UPDATE] button event onPress, onRelease
