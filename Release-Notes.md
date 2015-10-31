@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.20 ] Release Date: 30 Oct 2015
+* [BUGFIX] onXxxxx event scope
+
+
 --[ swf2js 0.5.19 ] Release Date: 30 Oct 2015
 * [NEW] TextField event onChanged
 * [BUGFIX] attachMovie
