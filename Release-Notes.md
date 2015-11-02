@@ -1,6 +1,13 @@
 Release Notes  
 ======
---[ swf2js 0.5.20 ] Release Date: 30 Oct 2015
+--[ swf2js 0.5.21 ] Release Date: 02 Nov 2015
+* [BUGFIX] ActionGoToFrame2
+* [BUGFIX] ActionAnd
+* [BUGFIX] ActionOr
+* [BUGFIX] ActionNot
+
+
+--[ swf2js 0.5.20 ] Release Date: 01 Nov 2015
 * [BUGFIX] onXxxxx event scope
 
 
