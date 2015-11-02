@@ -5,6 +5,8 @@ Release Notes
 * [BUGFIX] ActionAnd
 * [BUGFIX] ActionOr
 * [BUGFIX] ActionNot
+* [BUGFIX] TextField textColor
+* [BUGFIX] Property enabled
 
 
 --[ swf2js 0.5.20 ] Release Date: 01 Nov 2015
