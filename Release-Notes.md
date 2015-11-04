@@ -1,5 +1,14 @@
 Release Notes  
 ======
+--[ swf2js 0.5.22 ] Release Date: 04 Nov 2015
+* [NEW] lineStyle
+* [NEW] beginFill
+* [NEW] moveTo
+* [NEW] lineTo
+* [NEW] curveTo
+* [NEW] endFill
+
+
 --[ swf2js 0.5.21 ] Release Date: 02 Nov 2015
 * [BUGFIX] ActionGoToFrame2
 * [BUGFIX] ActionAnd
