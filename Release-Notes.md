@@ -4,6 +4,8 @@ Release Notes
 * [NEW] onRollOver
 * [NEW] onDragOut
 * [NEW] onDragOver
+* [BUGFIX] duplicateMovieClip
+* [BUGFIX] gotoAndStop
 
 
 --[ swf2js 0.5.22 ] Release Date: 04 Nov 2015
