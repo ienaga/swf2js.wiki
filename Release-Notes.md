@@ -1,5 +1,11 @@
 Release Notes  
 ======
+--[ swf2js 0.5.23 ] Release Date: 05 Nov 2015
+* [NEW] onRollOver
+* [NEW] onDragOut
+* [NEW] onDragOver
+
+
 --[ swf2js 0.5.22 ] Release Date: 04 Nov 2015
 * [NEW] lineStyle
 * [NEW] beginFill
