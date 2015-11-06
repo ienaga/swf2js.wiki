@@ -2,6 +2,8 @@ Release Notes
 ======
 --[ swf2js 0.5.24 ] Release Date: 07 Nov 2015
 * [BUGFIX] Button Event
+* [BUGFIX] ActionDefineFunction
+* [BUGFIX] ActionDefineFunction2
 
 
 --[ swf2js 0.5.23 ] Release Date: 05 Nov 2015
