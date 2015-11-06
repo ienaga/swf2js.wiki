@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.24 ] Release Date: 07 Nov 2015
+* [BUGFIX] Button Event
+
+
 --[ swf2js 0.5.23 ] Release Date: 05 Nov 2015
 * [NEW] onRollOver
 * [NEW] onRollOut
