@@ -4,6 +4,7 @@ Release Notes
 * [BUGFIX] Button Event
 * [BUGFIX] ActionDefineFunction
 * [BUGFIX] ActionDefineFunction2
+* [BUGFIX] Render Remove
 
 
 --[ swf2js 0.5.23 ] Release Date: 05 Nov 2015
