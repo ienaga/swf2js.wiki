@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.25 ] Release Date: 09 Nov 2015
+* [BUGFIX] swapDepths
+* [BUGFIX] Render Remove
+
+
 --[ swf2js 0.5.24 ] Release Date: 07 Nov 2015
 * [BUGFIX] Button Event
 * [BUGFIX] ActionDefineFunction
