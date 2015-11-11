@@ -1,8 +1,9 @@
 Release Notes  
 ======
---[ swf2js 0.5.26 ] Release Date: 10 Nov 2015
+--[ swf2js 0.5.26 ] Release Date: 11 Nov 2015
 * [BUGFIX] focalGradient
 * [BUGFIX] ActionPush
+* [BUGFIX] ActionScript scope "this"
 
 
 --[ swf2js 0.5.25 ] Release Date: 09 Nov 2015
