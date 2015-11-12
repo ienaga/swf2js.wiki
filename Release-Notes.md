@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.27 ] Release Date: 12 Nov 2015
+* [BUGFIX] ActionGetVariable
+* [BUGFIX] ActionSetVariable
+
+
 --[ swf2js 0.5.26 ] Release Date: 11 Nov 2015
 * [BUGFIX] focalGradient
 * [BUGFIX] ActionPush
