@@ -3,7 +3,7 @@ Release Notes
 --[ swf2js 0.5.29 ] Release Date: 17 Nov 2015
 * [BUGFIX] DefineBits & JPEGTables
 * [BUGFIX] TextField.text
-
+* [BUGFIX] attachMovie
 
 --[ swf2js 0.5.28 ] Release Date: 16 Nov 2015
 * [BUGFIX] Property _width 0 
