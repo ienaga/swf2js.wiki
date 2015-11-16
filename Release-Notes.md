@@ -1,10 +1,14 @@
 Release Notes  
 ======
+--[ swf2js 0.5.29 ] Release Date: 17 Nov 2015
+* [BUGFIX] DefineBits & JPEGTables
+
+
+
 --[ swf2js 0.5.28 ] Release Date: 16 Nov 2015
 * [BUGFIX] Property _width 0 
 * [BUGFIX] Property _height 0
 * [BUGFIX] Property bounds (lineTo,curveTo)
-
 
 
 --[ swf2js 0.5.27 ] Release Date: 12 Nov 2015
@@ -13,7 +17,6 @@ Release Notes
 * [BUGFIX] ActionGetVariable
 * [BUGFIX] ActionSetVariable
 * [BUGFIX] Dot Syntax
-
 
 
 --[ swf2js 0.5.26 ] Release Date: 11 Nov 2015
