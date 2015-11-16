@@ -1,5 +1,12 @@
 Release Notes  
 ======
+--[ swf2js 0.5.28 ] Release Date: 16 Nov 2015
+* [BUGFIX] Property _width 0 
+* [BUGFIX] Property _height 0
+* [BUGFIX] Property bounds (lineTo,curveTo)
+
+
+
 --[ swf2js 0.5.27 ] Release Date: 12 Nov 2015
 * [NEW] onKeyDown
 * [NEW] onKeyUp
