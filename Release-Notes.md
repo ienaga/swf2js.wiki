@@ -1,5 +1,11 @@
 Release Notes  
 ======
+--[ swf2js 0.5.30 ] Release Date: 27 Nov 2015
+* [NEW] SharedObject
+* [BUGFIX] ActionGetMember
+* [BUGFIX] ActionSetMember
+
+
 --[ swf2js 0.5.29 ] Release Date: 17 Nov 2015
 * [BUGFIX] DefineBits & JPEGTables
 * [BUGFIX] TextField.text
