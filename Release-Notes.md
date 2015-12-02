@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.31 ] Release Date: 02 Dec 2015
+* [BUGFIX] hitTest (shapeFlag)
+
+
 --[ swf2js 0.5.30 ] Release Date: 27 Nov 2015
 * [NEW] SharedObject
 * [BUGFIX] ActionGetMember
