@@ -1,8 +1,8 @@
 Release Notes  
 ======
 --[ swf2js 0.5.32 ] Release Date: 08 Dec 2015
-[BUGFIX] MovieClip remove
-[BUGFIX] touch event
+* [BUGFIX] MovieClip remove
+* [BUGFIX] touch event
 
 
 --[ swf2js 0.5.31 ] Release Date: 02 Dec 2015
