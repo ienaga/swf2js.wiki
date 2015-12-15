@@ -1,5 +1,15 @@
 Release Notes  
 ======
+--[ swf2js 0.5.33 ] Release Date: 15 Dec 2015
+* [NEW] getInstanceAtDepth
+* [BUGFIX] setMask
+* [BUGFIX] swapDepths
+* [BUGFIX] getNextHighestDepth
+* [BUGFIX] attachMovie
+* [BUGFIX] removeMovieClip
+* [BUGFIX] _xscale, _yscale
+
+
 --[ swf2js 0.5.32 ] Release Date: 08 Dec 2015
 * [BUGFIX] MovieClip remove
 * [BUGFIX] touch event
