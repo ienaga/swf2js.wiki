@@ -1,7 +1,7 @@
 Release Notes  
 ======
 --[ swf2js 0.5.34 ] Release Date: 17 Dec 2015
-* [NEW] Touch Event Shape Cache
+* [BUGFIX] Touch Event
 * [BUGFIX] ActionStringEquals
 
 
