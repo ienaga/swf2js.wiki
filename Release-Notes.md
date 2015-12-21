@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.35 ] Release Date: 21 Dec 2015
+* [BUGFIX] swapDepths
+
+
 --[ swf2js 0.5.34 ] Release Date: 17 Dec 2015
 * [BUGFIX] Touch Event
 * [BUGFIX] ActionStringEquals
