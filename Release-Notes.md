@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.36 ] Release Date: 22 Dec 2015
+* [BUGFIX] parse DefineButton, DefineButton2
+
+
 --[ swf2js 0.5.35 ] Release Date: 21 Dec 2015
 * [BUGFIX] swapDepths
 * [UPDATE] refactoring VectorToCanvas
