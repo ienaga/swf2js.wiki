@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.37 ] Release Date: 25 Dec 2015
+* [BUGFIX] onClipEvent(initialize)
+* [BUGFIX] onClipEvent(construct)
+
+
 --[ swf2js 0.5.36 ] Release Date: 22 Dec 2015
 * [BUGFIX] parse DefineButton, DefineButton2
 
