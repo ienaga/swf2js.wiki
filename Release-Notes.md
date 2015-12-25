@@ -7,6 +7,8 @@ Release Notes
 * [BUGFIX] onData
 * [BUGFIX] loadVariables
 * [BUGFIX] loadMovie
+* [BUGFIX] gotoAndPlay
+* [BUGFIX] gotoAndStop
 
 
 --[ swf2js 0.5.36 ] Release Date: 22 Dec 2015
