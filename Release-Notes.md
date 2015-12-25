@@ -5,6 +5,8 @@ Release Notes
 * [BUGFIX] onClipEvent(construct)
 * [BUGFIX] onClipEvent(data)
 * [BUGFIX] onData
+* [BUGFIX] loadVariables
+* [BUGFIX] loadMovie
 
 
 --[ swf2js 0.5.36 ] Release Date: 22 Dec 2015
