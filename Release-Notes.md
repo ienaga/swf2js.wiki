@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.5.37 ] Release Date: 25 Dec 2015
+--[ swf2js 0.5.37 ] Release Date: 28 Dec 2015
 * [BUGFIX] onClipEvent(initialize)
 * [BUGFIX] onClipEvent(construct)
 * [BUGFIX] onClipEvent(data)
