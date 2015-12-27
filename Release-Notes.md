@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.38 ] Release Date: 27 Dec 2015
+* [BUGFIX] key action
+* [BUGFIX] RemoveObject, RemoveObject2
+
+
 --[ swf2js 0.5.37 ] Release Date: 26 Dec 2015
 * [BUGFIX] onClipEvent(initialize)
 * [BUGFIX] onClipEvent(construct)
