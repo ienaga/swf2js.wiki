@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.5.39 ] Release Date: 29 Dec 2015
+* [BUGFIX] ActionDefineFunction2
+
+
 --[ swf2js 0.5.38 ] Release Date: 27 Dec 2015
 * [BUGFIX] key action
 * [BUGFIX] RemoveObject, RemoveObject2
