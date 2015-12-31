@@ -24,4 +24,4 @@
 
 ##### *ActionScript*  
 
-* ActionScript 3.x
+* ActionScript3
