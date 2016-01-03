@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.40 ] Release Date: 03 Jan 2016
+* [BUGFIX] touch event
+* [BUGFIX] ActionScript local property
+
+
 --[ swf2js 0.5.39 ] Release Date: 29 Dec 2015
 * [BUGFIX] ActionDefineFunction2
 
