@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.5.41 ] Release Date: 10 Jan 2016
+* [NEW] Object.registerClass
+* [BUGFIX] DoInitActions
+
+
 --[ swf2js 0.5.40 ] Release Date: 03 Jan 2016
 * [BUGFIX] touch event
 * [BUGFIX] ActionScript local property
