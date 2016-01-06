@@ -2,7 +2,13 @@ Release Notes
 ======
 --[ swf2js 0.5.41 ] Release Date: 10 Jan 2016
 * [NEW] Object.registerClass
+* [NEW] Color
 * [BUGFIX] DoInitActions
+* [BUGFIX] ActionStartDrag
+* [BUGFIX] onClipEvent(dragOver)
+* [BUGFIX] onClipEvent(rollOut)
+* [BUGFIX] onClipEvent(rollOver)
+* [BUGFIX] onClipEvent(dragOut)
 
 
 --[ swf2js 0.5.40 ] Release Date: 03 Jan 2016
