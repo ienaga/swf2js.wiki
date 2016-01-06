@@ -1,8 +1,17 @@
 Release Notes  
 ======
---[ swf2js 0.5.41 ] Release Date: 10 Jan 2016
+--[ swf2js 0.5.41 ] Release Date: 20 Jan 2016
 * [NEW] Object.registerClass
 * [NEW] Color
+* [NEW] BlurFilter
+* [NEW] BevelFilter
+* [NEW] GradientBevelFilter
+* [NEW] GlowFilter
+* [NEW] GradientGlowFilter
+* [NEW] DropShadowFilter
+* [NEW] ColorMatrixFilter
+* [NEW] ConvolutionFilter
+* [NEW] DisplacementMapFilter
 * [BUGFIX] DoInitActions
 * [BUGFIX] ActionStartDrag
 * [BUGFIX] onClipEvent(dragOver)
