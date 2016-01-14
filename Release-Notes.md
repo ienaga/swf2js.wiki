@@ -5,6 +5,7 @@ Release Notes
 * [NEW] Color
 * [NEW] BlurFilter
 * [NEW] DropShadowFilter
+* [NEW] GlowFilter
 * [NEW] Sprite
 * [NEW] DisplayObjectContainer
 * [NEW] InteractiveObject
