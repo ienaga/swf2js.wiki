@@ -10,6 +10,7 @@ Release Notes
 * [NEW] InteractiveObject
 * [NEW] DisplayObject
 * [NEW] EventDispatcher
+* [BUGFIX] hitTest
 * [BUGFIX] DoInitActions
 * [BUGFIX] ActionStartDrag
 * [BUGFIX] onClipEvent(dragOver)
