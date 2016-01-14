@@ -1,9 +1,12 @@
-##### *Effect*  
-* Filter
-
 ##### *Codec*
 * Audio
 * Video
+
+
+##### *ActionScript*  
+
+* ActionScript3
+
 
 ##### *TAG*  
 
@@ -25,7 +28,3 @@
 ##### *MODE*  
 
 * WebGL  
-
-##### *ActionScript*  
-
-* ActionScript3
