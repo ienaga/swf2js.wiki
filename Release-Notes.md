@@ -18,6 +18,7 @@ Release Notes
 * [BUGFIX] onClipEvent(rollOut)
 * [BUGFIX] onClipEvent(rollOver)
 * [BUGFIX] onClipEvent(dragOut)
+* [BUGFIX] TextField(outline wordwrap and multiline)
 
 
 --[ swf2js 0.5.40 ] Release Date: 03 Jan 2016
