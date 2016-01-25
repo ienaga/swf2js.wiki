@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.6.0 ] Release Date: 25 Jan 2016
+--[ swf2js 0.6.0 ] Release Date: 29 Jan 2016
 * [NEW] Object.registerClass
 * [NEW] Color
 * [NEW] BlurFilter
