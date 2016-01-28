@@ -22,7 +22,7 @@ Release Notes
 * [BUGFIX] TextField(outline wordwrap and multiline)
 * [BUGFIX] createEmptyMovieClip
 * [BUGFIX] MovieClip Controller
-
+* [BUGFIX] lineStyle
 
 --[ swf2js 0.5.40 ] Release Date: 03 Jan 2016
 * [BUGFIX] touch event
