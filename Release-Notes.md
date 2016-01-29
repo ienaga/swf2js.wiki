@@ -1,17 +1,18 @@
 Release Notes  
 ======
 --[ swf2js 0.6.0 ] Release Date: 15 Feb 2016
-* [NEW] Object.registerClass
-* [NEW] Color
 * [NEW] BlurFilter
 * [NEW] DropShadowFilter
 * [NEW] GlowFilter
 * [NEW] BevelFilter
+* [NEW] Graphics
 * [NEW] Sprite
 * [NEW] DisplayObjectContainer
 * [NEW] InteractiveObject
 * [NEW] DisplayObject
 * [NEW] EventDispatcher
+* [NEW] Color
+* [NEW] Object.registerClass
 * [BUGFIX] hitTest
 * [BUGFIX] DoInitActions
 * [BUGFIX] ActionStartDrag
@@ -23,6 +24,8 @@ Release Notes
 * [BUGFIX] createEmptyMovieClip
 * [BUGFIX] MovieClip Controller
 * [BUGFIX] lineStyle
+* [BUGFIX] setMask
+
 
 --[ swf2js 0.5.40 ] Release Date: 03 Jan 2016
 * [BUGFIX] touch event
