@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.6.0 ] Release Date: 15 Feb 2016
+--[ swf2js 0.6.0 ] Release Date: 25 Feb 2016
 * [NEW] BlurFilter
 * [NEW] DropShadowFilter
 * [NEW] GlowFilter
