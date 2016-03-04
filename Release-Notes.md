@@ -27,6 +27,8 @@ Release Notes
 * [BUGFIX] lineStyle
 * [BUGFIX] setMask
 * [BUGFIX] ActionCallMethod
+* [BUGFIX] ActionDefineFunction2
+
 
 --[ swf2js 0.5.40 ] Release Date: 03 Jan 2016
 * [BUGFIX] touch event
