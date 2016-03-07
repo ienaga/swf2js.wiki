@@ -13,6 +13,7 @@ Release Notes
 * [NEW] EventDispatcher
 * [NEW] Color
 * [NEW] Object.registerClass
+* [NEW] Object.addProperty
 * [BUGFIX] SimpleButton state change remove action
 * [BUGFIX] hitTest
 * [BUGFIX] DoInitActions
