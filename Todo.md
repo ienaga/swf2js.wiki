@@ -1,4 +1,13 @@
+##### *Filter*
+
+* GradientGlowFilter
+* ConvolutionFilter
+* GradientBevelFilter
+* ColorMatrixFilter
+
+
 ##### *Codec*
+
 * Audio
 * Video
 
