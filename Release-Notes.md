@@ -1,9 +1,11 @@
 Release Notes  
 ======
 --[ swf2js 0.6.2 ] Release Date: 15 Mar 2016
+* [NEW] createMovieClip
 * [NEW] createSprite
 * [NEW] createButton
 * [NEW] createText
+* [NEW] createShape
 
 
 --[ swf2js 0.6.1 ] Release Date: 14 Mar 2016
