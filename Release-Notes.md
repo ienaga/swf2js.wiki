@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.3 ] Release Date: 16 Mar 2016
+* [BUGFIX] ActionCallMethod
+
+
 --[ swf2js 0.6.2 ] Release Date: 15 Mar 2016
 * [NEW] createMovieClip
 * [NEW] createSprite
