@@ -1,5 +1,11 @@
 Release Notes  
 ======
+--[ swf2js 0.6.4 ] Release Date: 17 Mar 2016
+* [NEW] getDisplayObject
+* [NEW] LoadVars
+* [DELETE] getMovieClip
+
+
 --[ swf2js 0.6.3 ] Release Date: 16 Mar 2016
 * [BUGFIX] ActionCallMethod
 
