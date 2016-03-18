@@ -3,6 +3,8 @@ Release Notes
 --[ swf2js 0.6.5 ] Release Date: 18 Mar 2016
 * [BUGFIX] drawCircle
 * [BUGFIX] drawEllipse
+* [BUGFIX] drawRoundRect
+
 
 --[ swf2js 0.6.4 ] Release Date: 17 Mar 2016
 * [NEW] getDisplayObject
