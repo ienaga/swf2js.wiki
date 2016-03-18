@@ -4,6 +4,8 @@ Release Notes
 * [BUGFIX] drawCircle
 * [BUGFIX] drawEllipse
 * [BUGFIX] drawRoundRect
+* [BUGFIX] onDragOver
+* [BUGFIX] onDragOut
 
 
 --[ swf2js 0.6.4 ] Release Date: 17 Mar 2016
