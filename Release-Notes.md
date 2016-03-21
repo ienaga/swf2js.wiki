@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.6.6 ] Release Date: 25 Mar 2016
+--[ swf2js 0.6.6 ] Release Date: 21 Mar 2016
 * [NEW] MovieClipLoader
 
 
