@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.6 ] Release Date: 25 Mar 2016
+* [NEW] MovieClipLoader
+
+
 --[ swf2js 0.6.5 ] Release Date: 18 Mar 2016
 * [BUGFIX] drawCircle
 * [BUGFIX] drawEllipse
