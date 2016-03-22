@@ -2,6 +2,7 @@ Release Notes
 ======
 --[ swf2js 0.6.7 ] Release Date: 25 Mar 2016
 * [BUGFIX] InitActions
+* [BUGFIX] ActionSetVariable (scope chain)
 
 
 --[ swf2js 0.6.6 ] Release Date: 21 Mar 2016
