@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.8 ] Release Date: 23 Mar 2016
+* [BUGFIX] ActionCallFunction
+* [BUGFIX] ActionCastOp
+
 --[ swf2js 0.6.7 ] Release Date: 22 Mar 2016
 * [BUGFIX] InitActions
 * [BUGFIX] ActionSetVariable (scope chain)
