@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.9 ] Release Date: 28 Mar 2016
+* [BUGFIX] ActionLoadMovie
+
+
 --[ swf2js 0.6.8 ] Release Date: 23 Mar 2016
 * [BUGFIX] ActionCallFunction
 * [BUGFIX] ActionCastOp
