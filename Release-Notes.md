@@ -1,6 +1,7 @@
 Release Notes  
 ======
 --[ swf2js 0.6.10 ] Release Date: 29 Mar 2016
+--[ swf2js 0.6.10 ] Release Date: 29 Mar 2016
 * [BUGFIX] Textfield onChange
 * [BUGFIX] StaticText hit area
 
