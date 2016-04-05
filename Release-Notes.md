@@ -1,9 +1,10 @@
 Release Notes  
 ======
---[ swf2js 0.6.11 ] Release Date: 10 Apr 2016
+--[ swf2js 0.6.11 ] Release Date: 05 Apr 2016
 * [BUGFIX] attachMovie
 * [BUGFIX] ActionNewMethod
 * [BUGFIX] removeMovieClip
+* [BUGFIX] ActionCallMethod
 
 
 --[ swf2js 0.6.10 ] Release Date: 29 Mar 2016
