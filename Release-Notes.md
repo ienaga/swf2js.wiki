@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.12 ] Release Date: 20 Apr 2016
+* [UPDATE] refactoring code
+
+
 --[ swf2js 0.6.11 ] Release Date: 05 Apr 2016
 * [BUGFIX] ActionCallMethod
 * [BUGFIX] ActionNewMethod
