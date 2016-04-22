@@ -1,3 +1,18 @@
+##### *MODE*  
+
+* WebGL 
+
+
+##### *ActionScript*  
+
+* ActionScript3
+
+
+##### *UN ZIP TYPE*  
+
+* LZMA  
+
+
 ##### *Filter*
 
 * GradientGlowFilter
@@ -12,11 +27,6 @@
 * Video
 
 
-##### *ActionScript*  
-
-* ActionScript3
-
-
 ##### *TAG*  
 
 * DefineButtonCxform  
@@ -28,12 +38,4 @@
 * DefineBinaryData  
 * DefineFont4  
 
-
-##### *UN ZIP TYPE*  
-
-* LZMA  
-
-
-##### *MODE*  
-
-* WebGL  
+ 
