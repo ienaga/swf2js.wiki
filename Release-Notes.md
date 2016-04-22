@@ -2,7 +2,7 @@ Release Notes
 ======
 --[ swf2js 0.6.13 ] Release Date: 22 Apr 2016
 * [BUGFIX] mask
-
+* [BUGFIX] setMask
 
 --[ swf2js 0.6.12 ] Release Date: 20 Apr 2016
 * [UPDATE] refactoring code
