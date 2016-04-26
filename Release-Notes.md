@@ -1,8 +1,9 @@
 Release Notes  
 ======
---[ swf2js 0.6.14 ] Release Date: 27 Apr 2016
+--[ swf2js 0.6.14 ] Release Date: 26 Apr 2016
 * [BUGFIX] ActionPushDuplicate
 * [BUGFIX] MovieClipLoader
+* [BUGFIX] super
 
 
 --[ swf2js 0.6.13 ] Release Date: 22 Apr 2016
