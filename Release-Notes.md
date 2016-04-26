@@ -4,7 +4,7 @@ Release Notes
 * [BUGFIX] ActionPushDuplicate
 * [BUGFIX] MovieClipLoader
 * [BUGFIX] super
-
+* [BUGFIX] hitTest
 
 --[ swf2js 0.6.13 ] Release Date: 22 Apr 2016
 * [BUGFIX] mask
