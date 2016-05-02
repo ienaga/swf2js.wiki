@@ -1,7 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.1５ ] Release Date: 15 May 2016
+* [BUGFIX] ActionCallMethod
 
-ActionCallMethod
+
 --[ swf2js 0.6.14 ] Release Date: 26 Apr 2016
 * [BUGFIX] ActionPushDuplicate
 * [BUGFIX] MovieClipLoader
