@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.6.15 ] Release Date: 02 May 2016
+--[ swf2js 0.6.15 ] Release Date: 07 May 2016
 * [BUGFIX] ActionCallMethod
 
 
