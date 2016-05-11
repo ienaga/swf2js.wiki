@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.16 ] Release Date: 12 May 2016
+* [BUGFIX] EditText (HTML Text)
+
+
 --[ swf2js 0.6.15 ] Release Date: 07 May 2016
 * [BUGFIX] ActionCallMethod
 
