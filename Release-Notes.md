@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.6.16 ] Release Date: 12 May 2016
+--[ swf2js 0.6.16 ] Release Date: 16 May 2016
 * [BUGFIX] EditText (HTML Text)
 * [BUGFIX] Property (toLowerCase)
 
