@@ -1,5 +1,11 @@
 Release Notes  
 ======
+--[ swf2js 0.6.17 ] Release Date: 25 May 2016
+* [BUGFIX] Object.prototype.addProperty
+* [BUGFIX] ActionTry
+* [BUGFIX] ActionThrow
+
+
 --[ swf2js 0.6.16 ] Release Date: 16 May 2016
 * [BUGFIX] EditText (HTML Text)
 * [BUGFIX] Property (toLowerCase)
