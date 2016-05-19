@@ -4,7 +4,7 @@ Release Notes
 * [BUGFIX] Object.prototype.addProperty
 * [BUGFIX] ActionTry
 * [BUGFIX] ActionThrow
-
+* [BUGFIX] ActionEquals2
 
 --[ swf2js 0.6.16 ] Release Date: 16 May 2016
 * [BUGFIX] EditText (HTML Text)
