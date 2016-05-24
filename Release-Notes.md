@@ -5,6 +5,9 @@ Release Notes
 * [BUGFIX] ActionTry
 * [BUGFIX] ActionThrow
 * [BUGFIX] ActionEquals2
+* [BUGFIX] MovieClipLoader
+* [BUGFIX] EditText (HTML Text)
+
 
 --[ swf2js 0.6.16 ] Release Date: 16 May 2016
 * [BUGFIX] EditText (HTML Text)
