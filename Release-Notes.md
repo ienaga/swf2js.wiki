@@ -5,6 +5,7 @@ Release Notes
 * [BUGFIX] ActionTry
 * [BUGFIX] ActionThrow
 * [BUGFIX] ActionEquals2
+* [BUGFIX] ActionExtends
 * [BUGFIX] MovieClipLoader
 * [BUGFIX] EditText (HTML Text)
 
