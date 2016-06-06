@@ -1,13 +1,14 @@
 Release Notes  
 ======
 --[ swf2js 0.6.17 ] Release Date: 15 Jun 2016
+* [NEW] Mouse
 * [BUGFIX] Object.prototype.addProperty
 * [BUGFIX] ActionTry
 * [BUGFIX] ActionThrow
 * [BUGFIX] ActionEquals2
 * [BUGFIX] ActionExtends
 * [BUGFIX] MovieClipLoader
-* [BUGFIX] EditText (HTML Text)
+* [BUGFIX] EditText (HTML Text, autoSize)
 
 
 --[ swf2js 0.6.16 ] Release Date: 16 May 2016
