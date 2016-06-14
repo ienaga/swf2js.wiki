@@ -10,6 +10,7 @@ Release Notes
 * [BUGFIX] MovieClipLoader
 * [BUGFIX] EditText (HTML Text, autoSize)
 * [BUGFIX] duplicateMovieClip
+* [BUGFIX] removeMovieClip
 
 
 --[ swf2js 0.6.16 ] Release Date: 16 May 2016
