@@ -2,6 +2,7 @@ Release Notes
 ======
 --[ swf2js 0.6.18 ] Release Date: 16 Jun 2016
 * [BUGFIX] duplicateMovieClip
+* [BUGFIX] TextField Filter Rendering
 
 
 --[ swf2js 0.6.17 ] Release Date: 14 Jun 2016
