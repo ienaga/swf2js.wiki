@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.6.18 ] Release Date: 25 Jun 2016
+--[ swf2js 0.6.18 ] Release Date: 21 Jun 2016
 * [BUGFIX] duplicateMovieClip
 * [BUGFIX] TextField Filter Rendering
 * [BUGFIX] ActionPush
