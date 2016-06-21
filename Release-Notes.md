@@ -4,7 +4,7 @@ Release Notes
 * [BUGFIX] duplicateMovieClip
 * [BUGFIX] TextField Filter Rendering
 * [BUGFIX] ActionPush
-
+* [BUGFIX] swapDepths
 
 
 --[ swf2js 0.6.17 ] Release Date: 14 Jun 2016
