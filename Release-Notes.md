@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.19 ] Release Date: 23 Jul 2016
+* [BUGFIX] Android clip
+
+
 --[ swf2js 0.6.18 ] Release Date: 21 Jun 2016
 * [BUGFIX] duplicateMovieClip
 * [BUGFIX] TextField Filter Rendering
