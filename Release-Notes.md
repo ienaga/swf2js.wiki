@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.6.20 ] Release Date: 23 Jul 2016
+* [UPDATE] Support background transparency - https://github.com/ienaga/swf2js/issues/3
+
+
 --[ swf2js 0.6.19 ] Release Date: 23 Jul 2016
 * [BUGFIX] Android clip
 
