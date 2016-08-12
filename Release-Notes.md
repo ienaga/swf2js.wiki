@@ -1,10 +1,18 @@
 Release Notes  
 ======
---[ swf2js 0.6.21 ] Release Date: 11 Aug 2016
+--[ swf2js 0.6.22 ] Release Date: 12 Aug 2016  
+@karkinge @vikbez Thank you for your suggestion.  
+* [NEW] Original Action [overwrite] and [Add] - https://github.com/ienaga/swf2js/issues/5
+
+
+--[ swf2js 0.6.21 ] Release Date: 11 Aug 2016  
+@vikbez Thank you PR.  
+@karkinge Thank you for your suggestion.  
 * [BUGFIX] Support background transparency - https://github.com/ienaga/swf2js/issues/3
 
 
---[ swf2js 0.6.20 ] Release Date: 10 Aug 2016
+--[ swf2js 0.6.20 ] Release Date: 10 Aug 2016  
+@vikbez Thank you for your suggestion.  
 * [UPDATE] Support background transparency - https://github.com/ienaga/swf2js/issues/3
 
 
@@ -19,7 +27,8 @@ Release Notes
 * [BUGFIX] swapDepths
 
 
---[ swf2js 0.6.17 ] Release Date: 14 Jun 2016
+--[ swf2js 0.6.17 ] Release Date: 14 Jun 2016  
+@yasurageruheya Thank you for your suggestion.  
 * [NEW] Mouse
 * [BUGFIX] Object.prototype.addProperty
 * [BUGFIX] ActionTry
