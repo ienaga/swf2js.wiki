@@ -1,5 +1,11 @@
 Release Notes  
 ======
+
+--[ swf2js 0.6.23 ] Release Date: 15 Aug 2016
+* [UPDATE] Original Action overWriteAction - https://swf2js.wordpress.com/api/overwriteaction/
+* [UPDATE] Original Action addAction - https://swf2js.wordpress.com/api/addaction/
+
+
 --[ swf2js 0.6.22 ] Release Date: 12 Aug 2016  
 @karkinge @vikbez Thank you for your suggestion.  
 * [NEW] Original Action [overwrite] and [Add] - https://github.com/ienaga/swf2js/issues/5
