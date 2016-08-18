@@ -3,11 +3,6 @@
 * WebGL 
 
 
-##### *ActionScript*  
-
-* ActionScript3
-
-
 ##### *UN ZIP TYPE*  
 
 * LZMA  
