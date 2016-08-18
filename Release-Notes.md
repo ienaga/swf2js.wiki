@@ -1,5 +1,8 @@
 Release Notes  
 ======
+--[ swf2js 0.7.0 ] Release Date: 31 Aug 2016
+* [NEW] ActionScript 3.0 (BETA)
+
 
 --[ swf2js 0.6.23 ] Release Date: 15 Aug 2016
 * [UPDATE] Original Action overWriteAction - https://swf2js.wordpress.com/api/overwriteaction/
