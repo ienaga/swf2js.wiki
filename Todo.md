@@ -32,7 +32,6 @@
 * DefineButtonCxform  
 * ImportAssets  
 * EnableDebugger  
-* ScriptLimits  
 * SetTabIndex  
 * ImportAssets2  
 * DefineBinaryData  
