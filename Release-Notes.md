@@ -1,6 +1,7 @@
 Release Notes  
 ======
 --[ swf2js 0.7.0 ] Release Date: 19 Aug 2016
+--[ swf2js 0.7.0 ] Release Date: 19 Aug 2016
 * [NEW] ActionScript 3.0 (prototype)
 * [NEW] DebugID
 * [NEW] ScriptLimits
