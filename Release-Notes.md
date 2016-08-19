@@ -1,6 +1,9 @@
 Release Notes  
 ======
---[ swf2js 0.7.0 ] Release Date: 19 Aug 2016
+--[ swf2js 0.7.1 ] Release Date: 25 Aug 2016
+* [NEW] ActionSetSlot
+
+
 --[ swf2js 0.7.0 ] Release Date: 19 Aug 2016
 * [NEW] ActionScript 3.0 (prototype)
 * [NEW] DebugID
