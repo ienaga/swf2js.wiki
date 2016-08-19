@@ -1,11 +1,11 @@
-##### *MODE*  
-
-* WebGL 
-
-
 ##### *UN ZIP TYPE*  
 
 * LZMA  
+
+
+##### *MODE*  
+
+* WebGL 
 
 
 ##### *Filter*
