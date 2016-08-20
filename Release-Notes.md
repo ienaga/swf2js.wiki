@@ -1,6 +1,7 @@
 Release Notes  
 ======
 --[ swf2js 0.7.1 ] Release Date: 25 Aug 2016
+* [NEW] ActionNewActivation
 * [NEW] ActionSetSlot
 * [NEW] ActionGetScopeObject
 
