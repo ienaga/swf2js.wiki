@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.7.1 ] Release Date: 22 Aug 2016
+--[ swf2js 0.7.1 ] Release Date: 21 Aug 2016
 * [NEW] ActionNewActivation
 * [NEW] ActionGetSlot
 * [NEW] ActionSetSlot
