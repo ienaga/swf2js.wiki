@@ -1,10 +1,11 @@
 Release Notes  
 ======
---[ swf2js 0.7.1 ] Release Date: 21 Aug 2016
+--[ swf2js 0.7.1 ] Release Date: 22 Aug 2016
 * [NEW] ActionNewActivation
 * [NEW] ActionGetSlot
 * [NEW] ActionSetSlot
 * [NEW] ActionGetScopeObject
+* [BUGFIX] Android 4.x Math.log1p
 
 
 --[ swf2js 0.7.0 ] Release Date: 19 Aug 2016
