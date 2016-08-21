@@ -1,5 +1,12 @@
 Release Notes  
 ======
+--[ swf2js 0.7.2 ] Release Date: 21 Aug 2016
+* [NEW] ActionPushInt
+* [NEW] ActionPushDouble
+* [BUGFIX] DoABC
+
+
+
 --[ swf2js 0.7.1 ] Release Date: 21 Aug 2016
 * [NEW] ActionNewActivation
 * [NEW] ActionGetSlot
