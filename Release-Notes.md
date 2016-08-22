@@ -4,7 +4,7 @@ Release Notes
 * [NEW] ActionPushInt
 * [NEW] ActionPushDouble
 * [BUGFIX] DoABC
-
+* [BUGFIX] Graphics
 
 
 --[ swf2js 0.7.1 ] Release Date: 21 Aug 2016
