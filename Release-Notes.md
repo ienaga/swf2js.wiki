@@ -3,6 +3,7 @@ Release Notes
 --[ swf2js 0.7.2 ] Release Date: 23 Aug 2016
 * [NEW] ActionPushInt
 * [NEW] ActionPushDouble
+* [NEW] ActionPushByte
 * [BUGFIX] DoABC
 * [BUGFIX] Graphics
 
