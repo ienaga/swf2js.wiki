@@ -3,6 +3,7 @@ Release Notes
 --[ swf2js 0.7.3 ] Release Date: 15 Sep 2016
 * [BUGFIX] DoABC
 * [BUGFIX] Graphics
+* [NEW] ActionConstructProp
 
 
 --[ swf2js 0.7.2 ] Release Date: 23 Aug 2016
