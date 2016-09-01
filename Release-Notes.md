@@ -4,6 +4,7 @@ Release Notes
 * [BUGFIX] DoABC
 * [BUGFIX] Graphics
 * [NEW] ActionConstructProp
+* [NEW] Options FlashVars, quality, bgcolor
 
 
 --[ swf2js 0.7.2 ] Release Date: 23 Aug 2016
