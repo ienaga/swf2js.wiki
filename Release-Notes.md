@@ -1,6 +1,6 @@
 Release Notes  
 ======
---[ swf2js 0.7.3 ] Release Date: 15 Sep 2016
+--[ swf2js 0.7.3 ] Release Date: 01 Sep 2016
 * [BUGFIX] DoABC
 * [BUGFIX] ActionScript3
 * [BUGFIX] Graphics
