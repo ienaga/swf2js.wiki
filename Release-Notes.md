@@ -2,8 +2,8 @@ Release Notes
 ======
 --[ swf2js 0.7.3 ] Release Date: 15 Sep 2016
 * [BUGFIX] DoABC
+* [BUGFIX] ActionScript3
 * [BUGFIX] Graphics
-* [NEW] ActionConstructProp
 * [NEW] Options FlashVars, quality, bgcolor
 
 
