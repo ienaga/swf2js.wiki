@@ -1,5 +1,11 @@
 Release Notes  
 ======
+--[ swf2js 0.7.4 ] Release Date: 10 Sep 2016
+* [NEW] fscommand
+* [BUGFIX] DoABC
+* [BUGFIX] ActionScript3
+
+
 --[ swf2js 0.7.3 ] Release Date: 01 Sep 2016
 * [BUGFIX] DoABC
 * [BUGFIX] ActionScript3
