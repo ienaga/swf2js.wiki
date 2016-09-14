@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.7.6 ] Release Date: 14 Sep 2016
+* [NEW] Internet Explorer 10 And 11 Support
+* [BUGFIX] FireFox Touch Event
+
+
 --[ swf2js 0.7.5 ] Release Date: 08 Sep 2016
 * [BUGFIX] fscommand
 
