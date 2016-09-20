@@ -1,5 +1,9 @@
 Release Notes  
 ======
+--[ swf2js 0.7.7 ] Release Date: 20 Sep 2016
+* [BUGFIX] resize
+
+
 --[ swf2js 0.7.6 ] Release Date: 14 Sep 2016
 * [NEW] Internet Explorer 10 And 11 Support
 * [BUGFIX] FireFox Touch Event
