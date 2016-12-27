@@ -1,5 +1,10 @@
 Release Notes  
 ======
+--[ swf2js 0.7.8 ] Release Date: 27 Dec 2016
+* [BUGFIX] getURL (escape single quotation) @farejp(Qiita) Thank you for your suggestion.
+
+
+
 --[ swf2js 0.7.7 ] Release Date: 23 Sep 2016
 * [BUGFIX] resize
 * [BUGFIX] rendering(width=0,height=0)
