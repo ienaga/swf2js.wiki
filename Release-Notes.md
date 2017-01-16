@@ -4,7 +4,7 @@ Release Notes
 * [BUGFIX] getURL (escape single quotation) @farejp(Qiita) Thank you for your suggestion.
 * [BUGFIX] xscale=0 and yscale=0 @gorouza(Qiita) Thank you for your suggestion.
 * [UPDATE] refactoring rendering speed 
-* [NEW] create branch "develop" 
+
 
 --[ swf2js 0.7.7 ] Release Date: 23 Sep 2016
 * [BUGFIX] resize
