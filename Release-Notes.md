@@ -1,6 +1,7 @@
 Release Notes  
 ======
 --[ swf2js 0.7.8 ] Release Date: 25 Mar 2017
+* [NEW] unzip - LZMA  
 * [BUGFIX] getURL (escape single quotation) @farejp(Qiita) Thank you for your suggestion.
 * [BUGFIX] xscale=0 and yscale=0 @gorouza(Qiita) Thank you for your suggestion.
 * [UPDATE] refactoring rendering speed 
