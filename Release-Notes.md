@@ -1,12 +1,5 @@
 Release Notes  
 ======
---[ swf2js 0.7.8 ] Release Date: ...
-* [NEW] unzip - LZMA  
-* [NEW] filter - ColorMatrix, GradientGlow, GradientBevel, ConvolutionFilter
-* [BUGFIX] getURL (escape single quotation) @farejp(Qiita) Thank you for your suggestion.
-* [BUGFIX] xscale=0 and yscale=0 @gorouza(Qiita) Thank you for your suggestion.
-* [UPDATE] refactoring rendering speed 
-
 
 --[ swf2js 0.7.7 ] Release Date: 23 Sep 2016
 * [BUGFIX] resize
